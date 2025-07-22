@@ -1,0 +1,6 @@
+one:
+  contact: one
+  happened_at: <%= Time.current %>
+  channel: email
+  notes: First contact
+
