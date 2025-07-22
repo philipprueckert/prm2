@@ -1,0 +1,13 @@
+one:
+  first_name: John
+  last_name: Doe
+  email: john@example.com
+  phone: "1234567890"
+  birthday: 1990-01-01
+  city: Sample
+  country: Testland
+  notes: Sample note
+  last_contacted_at: <%= 1.day.ago %>
+  next_touch_at: <%= 1.day.from_now %>
+  frequency_cluster: 1
+
